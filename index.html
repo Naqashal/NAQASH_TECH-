@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="wnxbmPuiWi72qo025_IJGO7yGQzj6DmBvKZkSK7pf7Y" />
+
+  <title>NAQASH TECH — Classic Studio | 10-in-1 Free Tools &amp; Creator Hub</title>
+  <meta name="description" content="NAQASH TECH Classic Studio: 100% Free browser-based Photo to PDF Converter, Image Compressor in KB, Luxury DP Frame Maker, Stylish Gaming Fonts, YouTube HD Thumbnail Downloader, QR Code Generator, Viral Hashtags, Urdu Poetry, WhatsApp Direct Chat &amp; Exact Age Calculator." />
+  <meta name="keywords" content="NAQASH TECH, Photo to PDF converter, compress image in KB, DP frame maker, stylish gaming names Ludo PUBG, YouTube thumbnail downloader HD, QR code generator free, Urdu attitude poetry 2 lines, WhatsApp direct chat link, age calculator Pakistan" />
+  <meta name="author" content="Naqash Ali — NAQASH TECH" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph & PWA Meta -->
+  <meta property="og:title" content="NAQASH TECH — Classic Studio | 10-in-1 Free Tools &amp; Creator Hub" />
+  <meta property="og:description" content="Luxury browser-based utility suite: Photo to PDF, Image KB Compressor, DP Frames, Stylish Fonts, YouTube Thumbnails, QR Codes, Urdu Poetry, WhatsApp Direct &amp; Age Calculator." />
+  <meta property="og:image" content="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#b45309" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="NAQASH Studio" />
+  <link id="pwa-manifest-link" rel="manifest" href="" />
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "NAQASH TECH Classic Studio — 10-in-1 Free Tools & Creator Hub",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web, Android, iOS, Windows, macOS",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "PKR"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Naqash Ali (NAQASH TECH)",
+      "email": "naqash78780@gmail.com",
+      "address": "Mirza, Attock, Punjab, Pakistan"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, JetBrains Mono & Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Reliable Client-Side Libraries: jsPDF & QRCode.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+            urdu: ['"Noto Nastaliq Urdu"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==================== 3 CLASSIC LUXURY EXECUTIVE THEMES ==================== */
+    :root,
+    [data-theme="pearl"] {
+      --bg-page: #faf8f5;
+      --bg-card: #ffffff;
+      --bg-subtle: #f3efe8;
+      --bg-input: #fcfbf9;
+      --border-card: #e5dec9;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #6b7280;
+      --accent-primary: #b45309;
+      --accent-secondary: #d97706;
+      --accent-soft: rgba(180, 83, 9, 0.1);
+      --btn-bg: #111827;
+      --btn-text: #faf8f5;
+      --btn-hover: #1f2937;
+      --shadow-card: 0 10px 30px -10px rgba(17, 24, 39, 0.08);
+      --header-bg: rgba(250, 248, 245, 0.9);
+    }
+
+    [data-theme="royal"] {
+      --bg-page: #121110;
+      --bg-card: #1a1816;
+      --bg-subtle: #24211d;
+      --bg-input: #141210;
+      --border-card: rgba(234, 179, 8, 0.25);
+      --text-primary: #f9f6f0;
+      --text-secondary: #d1c7b7;
+      --text-muted: #9c9180;
+      --accent-primary: #eab308;
+      --accent-secondary: #facc15;
+      --accent-soft: rgba(234, 179, 8, 0.14);
+      --btn-bg: linear-gradient(135deg, #ca8a04 0%, #eab308 100%);
+      --btn-text: #121110;
+      --btn-hover: linear-gradient(135deg, #eab308 0%, #facc15 100%);
+      --shadow-card: 0 14px 36px -10px rgba(0, 0, 0, 0.65);
+      --header-bg: rgba(18, 17, 16, 0.9);
+    }
+
+    [data-theme="midnight"] {
+      --bg-page: #0f172a;
+      --bg-card: #162036;
+      --bg-subtle: #1e293b;
+      --bg-input: #0f172a;
+      --border-card: rgba(56, 189, 248, 0.24);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent-primary: #38bdf8;
+      --accent-secondary: #7dd3fc;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --btn-bg: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+      --btn-text: #0f172a;
+      --btn-hover: linear-gradient(135deg, #38bdf8 0%, #7dd3fc 100%);
+      --shadow-card: 0 14px 36px -10px rgba(2, 6, 23, 0.7);
+      --header-bg: rgba(15, 23, 42, 0.9);
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    .studio-header {
+      background-color: var(--header-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-card);
+    }
+
+    .bento-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      box-shadow: var(--shadow-card);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .bento-card:hover {
+      border-color: var(--accent-primary);
+      transform: translateY(-2px);
+    }
+
+    .studio-subtle {
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-card);
+    }
+
+    .studio-input {
+      background-color: var(--bg-input);
+      border: 1px solid var(--border-card);
+      color: var(--text-primary);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .studio-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+
+    .btn-exec {
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-exec:hover {
+      background: var(--btn-hover);
+      opacity: 0.96;
+    }
+
+    .btn-exec:active {
+      transform: scale(0.98);
+    }
+
+    .text-accent { color: var(--accent-primary); }
+    .bg-accent-soft { background-color: var(--accent-soft); }
+    .border-accent { border-color: var(--accent-primary); }
+    .text-sec { color: var(--text-secondary); }
+    .text-mut { color: var(--text-muted); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    input[type="range"] {
+      accent-color: var(--accent-primary);
+    }
+
+    #qrcode-box img,
+    #qrcode-box canvas {
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body data-theme="pearl" class="antialiased pb-16">
+
+  <!-- ==================== STICKY EXECUTIVE HEADER ==================== -->
+  <header class="studio-header sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 flex-shrink-0">
+        <div class="w-9 h-9 rounded-full p-[2px] border border-accent bg-accent-soft">
+          <img src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg"
+               alt="NAQASH TECH"
+               onerror="this.src='https://placehold.co/80x80/111827/eab308?text=NT'"
+               class="w-full h-full object-cover rounded-full" />
+        </div>
+        <div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-serif font-bold text-sm sm:text-lg tracking-tight">NAQASH TECH</span>
+            <span class="hidden md:inline-block px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-accent-soft text-accent">
+              STUDIO
+            </span>
+          </div>
+          <p class="hidden sm:block font-mono text-[10px] text-mut uppercase tracking-wider">10-in-1 Executive Utility Hub</p>
+        </div>
+      </a>
+
+      <!-- 3-Way Classic Theme Switcher -->
+      <div class="flex items-center gap-1 p-1 rounded-full studio-subtle" role="group" aria-label="Theme Switcher">
+        <button type="button" onclick="applyTheme('pearl')" id="btn-theme-pearl"
+                class="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium flex items-center gap-1.5 transition">
+          <span class="w-2 h-2 rounded-full bg-[#faf8f5] border border-[#b45309]"></span>
+          <span class="hidden md:inline">Pearl Light</span>
+          <span class="md:hidden">Pearl</span>
+        </button>
+        <button type="button" onclick="applyTheme('royal')" id="btn-theme-royal"
+                class="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium flex items-center gap-1.5 transition">
+          <span class="w-2 h-2 rounded-full bg-[#121110] border border-[#eab308]"></span>
+          <span class="hidden md:inline">Royal Gold</span>
+          <span class="md:hidden">Royal</span>
+        </button>
+        <button type="button" onclick="applyTheme('midnight')" id="btn-theme-midnight"
+                class="px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-medium flex items-center gap-1.5 transition">
+          <span class="w-2 h-2 rounded-full bg-[#0f172a] border border-[#38bdf8]"></span>
+          <span class="hidden md:inline">Midnight</span>
+          <span class="md:hidden">Slate</span>
+        </button>
+      </div>
+
+      <!-- Right Controls: EN / اردو + PWA Install App -->
+      <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+        <button type="button" onclick="toggleLanguage()"
+                class="px-2.5 py-1.5 rounded-full studio-subtle hover:border-accent text-[11px] font-semibold flex items-center gap-1 transition">
+          <span id="lbl-en" class="font-mono text-accent font-bold">EN</span>
+          <span class="text-mut">/</span>
+          <span id="lbl-ur" class="font-urdu text-xs text-sec">اردو</span>
+        </button>
+
+        <button type="button" onclick="handleInstallClick()"
+                class="px-3 py-1.5 rounded-full btn-exec text-[11px] flex items-center gap-1.5 shadow-sm">
+          <i class="fa-solid fa-download text-[10px]"></i>
+          <span data-i18n="installApp">Install App</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION, SEARCH & FILTER TABS ==================== -->
+  <section id="top" class="pt-8 sm:pt-12 pb-6 px-4 sm:px-6 max-w-7xl mx-auto">
+    <div class="max-w-3xl mx-auto text-center mb-7">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full studio-subtle mb-4">
+        <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+        <span data-i18n="heroTag" class="font-mono text-[11px] text-sec">NAQASH TECH STUDIO • 100% Free &amp; Private Browser Tools</span>
+      </div>
+
+      <h1 data-i18n="heroHeading" class="font-serif font-extrabold text-3xl sm:text-5xl tracking-tight leading-tight mb-3">
+        Essential Digital Utilities, <span class="italic text-accent">Refined.</span>
+      </h1>
+      <p data-i18n="heroSub" class="text-xs sm:text-base text-sec leading-relaxed max-w-2xl mx-auto mb-6">
+        Convert photos to PDF, compress KB size, create luxury DP frames, style gaming nicknames, download YouTube HD thumbnails, generate QR codes, copy 2-line Urdu poetry, chat on WhatsApp without saving numbers, and calculate exact age.
+      </p>
+
+      <!-- Real-Time Search Bar -->
+      <div class="relative max-w-xl mx-auto mb-5">
+        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-mut text-sm"></i>
+        <input type="text" id="tool-search-input" oninput="filterTools()"
+               placeholder="Search 10 tools (PDF, Compress, DP Frame, Fonts, YouTube, QR, Poetry, WhatsApp, Age)..."
+               class="w-full pl-11 pr-12 py-3.5 rounded-2xl studio-input text-xs sm:text-sm shadow-sm" />
+        <button type="button" id="search-clear-btn" onclick="resetToolSearch()"
+                class="hidden absolute right-3.5 top-1/2 -translate-y-1/2 font-mono text-[11px] text-mut hover:text-accent">
+          CLEAR
+        </button>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto pb-1 no-scrollbar">
+        <button type="button" onclick="selectCategory('all', this)" data-i18n="catAll"
+                class="cat-pill px-4 py-2 rounded-full text-xs font-semibold btn-exec whitespace-nowrap">
+          All Tools (10)
+        </button>
+        <button type="button" onclick="selectCategory('image-pdf', this)" data-i18n="catImgPdf"
+                class="cat-pill px-4 py-2 rounded-full text-xs font-medium studio-subtle text-sec hover:border-accent whitespace-nowrap transition">
+          <i class="fa-regular fa-file-pdf mr-1.5 text-accent"></i>Image &amp; PDF
+        </button>
+        <button type="button" onclick="selectCategory('creator-gaming', this)" data-i18n="catCreator"
+                class="cat-pill px-4 py-2 rounded-full text-xs font-medium studio-subtle text-sec hover:border-accent whitespace-nowrap transition">
+          <i class="fa-solid fa-wand-magic-sparkles mr-1.5 text-accent"></i>Creator &amp; Gaming
+        </button>
+        <button type="button" onclick="selectCategory('urdu-social', this)" data-i18n="catUrdu"
+                class="cat-pill px-4 py-2 rounded-full text-xs font-medium studio-subtle text-sec hover:border-accent whitespace-nowrap transition">
+          <i class="fa-solid fa-feather-pointed mr-1.5 text-accent"></i>Urdu &amp; Social
+        </button>
+      </div>
+    </div>
+
+    <!-- Subtle VIP Store Cross-Promo Banner -->
+    <div class="bento-card rounded-2xl p-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-3 text-center sm:text-left flex-col sm:flex-row">
+        <div class="w-10 h-10 rounded-xl bg-accent-soft border border-accent/30 flex items-center justify-center text-accent flex-shrink-0">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <div>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-accent font-semibold">NAQASH TECH VIP SERVICES • MIRZA, ATTOCK</span>
+          <p data-i18n="vipBannerText" class="text-xs sm:text-sm font-medium">
+            Custom Websites, Admin Panels, Named Android APKs, 4K Video Editing &amp; Social Media Growth
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="https://whatsapp.com/channel/0029Vb9sikE8PgsFLjgx0G1A" target="_blank" rel="noopener noreferrer"
+           class="px-3.5 py-2 rounded-xl studio-subtle hover:border-accent text-xs font-semibold flex items-center gap-1.5 transition">
+          <i class="fa-brands fa-whatsapp text-emerald-600"></i>
+          <span>Channel (1.3K+)</span>
+        </a>
+        <a href="https://wa.me/923115414770?text=Assalam-o-Alaikum%20NAQASH%20TECH!%20I%20visited%20your%20Classic%20Studio%20and%20want%20to%20inquire%20about%20your%20VIP%20Services."
+           target="_blank" rel="noopener noreferrer"
+           class="px-4 py-2 rounded-xl btn-exec text-xs flex items-center gap-1.5">
+          <span>Order on WhatsApp</span>
+          <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10-IN-1 BENTO TOOLS GRID ==================== -->
+  <main class="px-4 sm:px-6 max-w-7xl mx-auto">
+    <div id="empty-search-state" class="hidden bento-card rounded-3xl p-10 text-center my-6">
+      <i class="fa-solid fa-magnifying-glass text-2xl text-accent mb-2"></i>
+      <h3 class="font-serif font-bold text-xl mb-1">No matching tool found</h3>
+      <p class="text-xs text-sec mb-4">Try searching for PDF, Compress, DP Frame, Fonts, YouTube, QR, Hashtags, Poetry, WhatsApp, or Age.</p>
+      <button type="button" onclick="resetToolSearch()" class="px-5 py-2 rounded-full btn-exec text-xs">Show All 10 Tools</button>
+    </div>
+
+    <div id="tools-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- ==================== TOOL 1: PHOTO TO PDF CONVERTER ==================== -->
+      <article id="tool-pdf" data-cat="image-pdf" data-keys="photo to pdf converter image jpg png document"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">01 • IMAGE &amp; PDF</span>
+              <h2 data-i18n="t1Head" class="font-serif font-bold text-xl sm:text-2xl">Photo to PDF Converter</h2>
+              <p data-i18n="t1Sub" class="text-xs text-sec mt-0.5">Select one or multiple photos and generate a high-quality PDF file instantly.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-regular fa-file-pdf"></i>
+            </div>
+          </div>
+
+          <label class="block border-2 border-dashed border-accent/40 hover:border-accent rounded-2xl p-4 text-center cursor-pointer studio-subtle transition mb-4">
+            <input type="file" id="pdf-files" accept="image/*" multiple class="hidden" onchange="onPdfFilesSelected(event)" />
+            <i class="fa-solid fa-images text-lg text-accent mb-1"></i>
+            <span class="block text-xs font-semibold">Tap to Choose Photos (JPG / PNG / WebP)</span>
+            <span class="block font-mono text-[10px] text-mut mt-0.5">100% Private Browser Conversion</span>
+          </label>
+
+          <div class="grid grid-cols-2 gap-2.5 mb-3">
+            <div>
+              <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Orientation</label>
+              <select id="pdf-orient" class="w-full px-3 py-2 rounded-xl studio-input text-xs">
+                <option value="p">Portrait (Vertical)</option>
+                <option value="l">Landscape (Horizontal)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-mono text-[10px] text-mut mb-1 uppercase">PDF File Name</label>
+              <input type="text" id="pdf-name" value="NAQASH_TECH_Document" class="w-full px-3 py-2 rounded-xl studio-input text-xs" />
+            </div>
+          </div>
+
+          <div id="pdf-thumbs" class="grid grid-cols-4 gap-2 max-h-40 overflow-y-auto mb-3"></div>
+        </div>
+
+        <div class="pt-3 border-t border-[var(--border-card)] flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 font-mono text-xs text-sec">
+            <span id="pdf-count">0 photos selected</span>
+            <button type="button" onclick="resetPdfTool()" class="text-rose-600 hover:underline text-[11px]">Clear</button>
+          </div>
+          <button type="button" onclick="generatePdfDownload()" class="px-4 py-2.5 rounded-xl btn-exec text-xs flex items-center gap-1.5">
+            <i class="fa-solid fa-download"></i>
+            <span>Download PDF</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 2: IMAGE COMPRESSOR IN KB ==================== -->
+      <article id="tool-compress" data-cat="image-pdf" data-keys="image compressor reduce size kb cnic form optimizer"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">02 • IMAGE &amp; PDF</span>
+              <h2 data-i18n="t2Head" class="font-serif font-bold text-xl sm:text-2xl">Image Compressor in KB</h2>
+              <p data-i18n="t2Sub" class="text-xs text-sec mt-0.5">Reduce photo size in KB for online forms, CNIC uploads, and fast sharing.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-solid fa-compress"></i>
+            </div>
+          </div>
+
+          <label class="block border-2 border-dashed border-accent/40 hover:border-accent rounded-2xl p-4 text-center cursor-pointer studio-subtle transition mb-4">
+            <input type="file" id="comp-file" accept="image/*" class="hidden" onchange="onCompressSelected(event)" />
+            <i class="fa-solid fa-file-image text-lg text-accent mb-1"></i>
+            <span class="block text-xs font-semibold">Tap to Upload Photo</span>
+            <span class="block font-mono text-[10px] text-mut mt-0.5">Live KB Size Preview</span>
+          </label>
+
+          <div class="studio-subtle rounded-2xl p-3.5 space-y-3 mb-3">
+            <div>
+              <div class="flex justify-between font-mono text-[11px] mb-1">
+                <span class="text-sec">QUALITY LEVEL</span>
+                <span id="comp-qual-val" class="font-semibold text-accent">70%</span>
+              </div>
+              <input type="range" id="comp-qual" min="10" max="95" value="70" oninput="runImageCompression()" class="w-full cursor-pointer" />
+            </div>
+            <div>
+              <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Max Width (Resize)</label>
+              <select id="comp-width" onchange="runImageCompression()" class="w-full px-3 py-1.5 rounded-xl studio-input text-xs">
+                <option value="2400">Original Resolution</option>
+                <option value="1200" selected>1200px (Standard Web)</option>
+                <option value="800">800px (Lightweight)</option>
+                <option value="500">500px (CNIC / Form Upload)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="comp-stats" class="hidden grid grid-cols-3 gap-2 p-2.5 rounded-xl studio-subtle text-center mb-3">
+            <div>
+              <span class="block font-mono text-[10px] text-mut">ORIGINAL</span>
+              <span id="comp-orig-kb" class="font-mono font-bold text-xs text-rose-600">0 KB</span>
+            </div>
+            <div>
+              <span class="block font-mono text-[10px] text-mut">COMPRESSED</span>
+              <span id="comp-new-kb" class="font-mono font-bold text-xs text-emerald-600">0 KB</span>
+            </div>
+            <div>
+              <span class="block font-mono text-[10px] text-mut">SAVED</span>
+              <span id="comp-saved" class="font-mono font-bold text-xs text-accent">0%</span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" onclick="downloadCompressedImg()" class="w-full py-2.5 rounded-xl btn-exec text-xs flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-download"></i>
+          <span>Download Compressed JPG</span>
+        </button>
+      </article>
+
+      <!-- ==================== TOOL 3: LUXURY & CLASSIC DP FRAME MAKER ==================== -->
+      <article id="tool-dp" data-cat="creator-gaming" data-keys="luxury classic dp frame maker border ring profile picture naqash tech"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">03 • CREATOR &amp; GAMING</span>
+              <h2 data-i18n="t3Head" class="font-serif font-bold text-xl sm:text-2xl">Luxury &amp; Classic DP Frame Maker</h2>
+              <p data-i18n="t3Sub" class="text-xs text-sec mt-0.5">Add royal gold, emerald, or glowing rings with a custom badge to your profile DP.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-regular fa-circle-user"></i>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center mb-4">
+            <div class="sm:col-span-5 flex justify-center">
+              <div class="w-40 h-40 rounded-2xl studio-subtle p-2 flex items-center justify-center">
+                <canvas id="dp-canvas" width="500" height="500" class="w-full h-full rounded-xl"></canvas>
+              </div>
+            </div>
+
+            <div class="sm:col-span-7 space-y-2.5">
+              <label class="block w-full py-2 px-3 rounded-xl studio-subtle hover:border-accent text-center cursor-pointer text-xs font-semibold transition">
+                <input type="file" id="dp-upload" accept="image/*" class="hidden" onchange="onDpFileUpload(event)" />
+                <i class="fa-solid fa-camera mr-1.5 text-accent"></i> Upload Your DP Photo
+              </label>
+
+              <div>
+                <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Frame Style (5 Options)</label>
+                <select id="dp-style" onchange="renderDpCanvas()" class="w-full px-3 py-2 rounded-xl studio-input text-xs">
+                  <option value="royalGold">1. Royal Gold Ring</option>
+                  <option value="cyberEmerald">2. Cyber Emerald Ring</option>
+                  <option value="execPlatinum">3. Executive Platinum</option>
+                  <option value="crimsonVip">4. Crimson VIP Border</option>
+                  <option value="dualGlow">5. Dual Gold &amp; Emerald Glow</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Bottom Badge Text</label>
+                <input type="text" id="dp-badge-text" value="NAQASH TECH" maxlength="18" oninput="renderDpCanvas()"
+                       placeholder="e.g. NAQASH TECH" class="w-full px-3 py-2 rounded-xl studio-input text-xs font-mono" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" onclick="downloadDpPng()" class="w-full py-2.5 rounded-xl btn-exec text-xs flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-download"></i>
+          <span>Download HD DP Frame (PNG)</span>
+        </button>
+      </article>
+
+      <!-- ==================== TOOL 4: STYLISH FONTS & GAMING NICKNAMES ==================== -->
+      <article id="tool-fonts" data-cat="creator-gaming" data-keys="stylish fonts gaming nicknames ludo star pubg tiktok instagram symbols"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">04 • CREATOR &amp; GAMING</span>
+              <h2 data-i18n="t4Head" class="font-serif font-bold text-xl sm:text-2xl">Stylish Fonts &amp; Gaming Nicknames</h2>
+              <p data-i18n="t4Sub" class="text-xs text-sec mt-0.5">Generate 20+ fancy Unicode fonts &amp; VIP gaming symbols for Ludo Star, PUBG &amp; TikTok.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-solid fa-font"></i>
+            </div>
+          </div>
+
+          <input type="text" id="font-text-input" value="NAQASH TECH" oninput="buildFancyFonts()"
+                 placeholder="Enter your name or clan tag..." class="w-full px-3.5 py-2.5 rounded-xl studio-input text-sm font-medium mb-3" />
+
+          <div id="fancy-fonts-list" class="space-y-2 max-h-56 overflow-y-auto pr-1"></div>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 5: YOUTUBE HD THUMBNAIL DOWNLOADER ==================== -->
+      <article id="tool-yt" data-cat="creator-gaming" data-keys="youtube thumbnail downloader hd maxres 1280x720 shorts cover"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">05 • CREATOR &amp; GAMING</span>
+              <h2 data-i18n="t5Head" class="font-serif font-bold text-xl sm:text-2xl">YouTube HD Thumbnail Downloader</h2>
+              <p data-i18n="t5Sub" class="text-xs text-sec mt-0.5">Extract MaxRes (1280x720), HQ (480x360), and MQ thumbnails from any YouTube/Shorts URL.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-rose-600 flex-shrink-0">
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
+
+          <div class="flex gap-2 mb-3">
+            <input type="text" id="yt-url-input" placeholder="Paste YouTube video or Shorts URL..."
+                   class="flex-1 px-3.5 py-2.5 rounded-xl studio-input text-xs" />
+            <button type="button" onclick="extractYoutubeThumbs()" class="px-4 py-2.5 rounded-xl btn-exec text-xs">
+              Extract
+            </button>
+          </div>
+
+          <div id="yt-thumbs-output" class="space-y-3 max-h-60 overflow-y-auto pr-1">
+            <div class="studio-subtle rounded-2xl p-6 text-center">
+              <i class="fa-brands fa-youtube text-2xl text-mut mb-1"></i>
+              <p class="text-xs text-sec">Paste a YouTube link above (e.g. <span class="font-mono">https://youtu.be/dQw4w9WgXcQ</span>) to preview and download HD thumbnails.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 6: CUSTOM QR CODE GENERATOR ==================== -->
+      <article id="tool-qr" data-cat="creator-gaming" data-keys="custom qr code generator whatsapp link url text png"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">06 • CREATOR &amp; GAMING</span>
+              <h2 data-i18n="t6Head" class="font-serif font-bold text-xl sm:text-2xl">Custom QR Code Generator</h2>
+              <p data-i18n="t6Sub" class="text-xs text-sec mt-0.5">Generate scannable QR codes for WhatsApp links, websites, or text in custom colors.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-solid fa-qrcode"></i>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center mb-4">
+            <div class="sm:col-span-7 space-y-3">
+              <div>
+                <label class="block font-mono text-[10px] text-mut mb-1 uppercase">URL, WhatsApp Link, or Text</label>
+                <input type="text" id="qr-text" value="https://wa.me/923115414770" oninput="buildQrCode()"
+                       placeholder="Enter URL or message..." class="w-full px-3 py-2 rounded-xl studio-input text-xs" />
+              </div>
+
+              <div class="studio-subtle px-3 py-2 rounded-xl flex items-center justify-between">
+                <span class="font-mono text-[11px] text-sec">QR FOREGROUND COLOR</span>
+                <input type="color" id="qr-color" value="#111827" onchange="buildQrCode()" class="w-7 h-7 bg-transparent border-0 cursor-pointer" />
+              </div>
+            </div>
+
+            <div class="sm:col-span-5 flex justify-center">
+              <div class="p-3 rounded-2xl bg-white border border-gray-200 shadow-sm">
+                <div id="qrcode-box"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" onclick="downloadQrCodePng()" class="w-full py-2.5 rounded-xl btn-exec text-xs flex items-center justify-center gap-1.5">
+          <i class="fa-solid fa-download"></i>
+          <span>Download QR Code (PNG)</span>
+        </button>
+      </article>
+
+      <!-- ==================== TOOL 7: VIRAL HASHTAGS & VIP BIO STUDIO ==================== -->
+      <article id="tool-bio" data-cat="urdu-social" data-keys="viral hashtags vip profile bio studio tiktok instagram attitude tech fitness"
+               class="tool-box lg:col-span-5 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">07 • URDU &amp; SOCIAL</span>
+              <h2 data-i18n="t7Head" class="font-serif font-bold text-xl sm:text-2xl">Viral Hashtags &amp; VIP Bio Studio</h2>
+              <p data-i18n="t7Sub" class="text-xs text-sec mt-0.5">Generate 25 trending hashtags and 4 copy-ready VIP profile bios for TikTok &amp; IG.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-solid fa-hashtag"></i>
+            </div>
+          </div>
+
+          <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Select Niche Category</label>
+          <select id="bio-category" onchange="renderHashtagsAndBios()" class="w-full px-3 py-2 rounded-xl studio-input text-xs mb-3">
+            <option value="attitude">👑 Royal Attitude &amp; Boss</option>
+            <option value="tech">💻 Tech, Coding &amp; Digital Store</option>
+            <option value="editing">🎬 Video Editing, CapCut &amp; VFX</option>
+            <option value="fitness">💪 Fitness, Gym &amp; Motivation</option>
+            <option value="islamic">🕌 Islamic Reminders &amp; Deen</option>
+            <option value="love">❤️ Love, Aesthetic &amp; Poetry</option>
+          </select>
+
+          <div class="mb-3">
+            <div class="flex items-center justify-between mb-1">
+              <span class="font-mono text-[10px] font-semibold text-accent uppercase">25 Trending Hashtags</span>
+              <button type="button" onclick="copyElementText('hashtags-output', '25 Hashtags Copied!')" class="font-mono text-[10px] text-emerald-600 hover:underline">
+                Copy All
+              </button>
+            </div>
+            <div id="hashtags-output" class="studio-subtle p-2.5 rounded-xl font-mono text-[11px] leading-relaxed select-all"></div>
+          </div>
+
+          <div>
+            <span class="block font-mono text-[10px] font-semibold text-accent uppercase mb-1">4 Ready-to-Copy VIP Bios</span>
+            <div id="bios-output" class="space-y-2 max-h-48 overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 8: URDU POETRY & WHATSAPP STATUS STUDIO ==================== -->
+      <article id="tool-poetry" data-cat="urdu-social" data-keys="urdu poetry shayari whatsapp status 2 lines attitude sad romantic islamic nastaliq"
+               class="tool-box lg:col-span-7 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex flex-wrap items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">08 • URDU &amp; SOCIAL</span>
+              <h2 data-i18n="t8Head" class="font-serif font-bold text-xl sm:text-2xl">Urdu Poetry &amp; WhatsApp Status Studio</h2>
+              <p data-i18n="t8Sub" class="text-xs text-sec mt-0.5">Search &amp; copy 20+ 2-line Urdu shayari verses in Nastaliq script or share to WhatsApp.</p>
+            </div>
+            <span class="font-urdu text-base text-accent pt-1">اردو شاعری اسٹوڈیو</span>
+          </div>
+
+          <input type="text" id="poetry-search" oninput="renderUrduPoetry()"
+                 placeholder="Search Urdu or Roman poetry (e.g. waqt, sher, muhabbat, sabar, dost)..."
+                 class="w-full px-3.5 py-2 rounded-xl studio-input text-xs mb-2.5" />
+
+          <div class="flex items-center gap-1.5 overflow-x-auto pb-2 mb-3 no-scrollbar">
+            <button type="button" onclick="setPoetryTab('all', this)" class="poet-tab px-3 py-1 rounded-full text-[11px] font-semibold btn-exec whitespace-nowrap">All (20)</button>
+            <button type="button" onclick="setPoetryTab('attitude', this)" class="poet-tab px-3 py-1 rounded-full text-[11px] font-medium studio-subtle text-sec whitespace-nowrap">👑 Attitude</button>
+            <button type="button" onclick="setPoetryTab('sad', this)" class="poet-tab px-3 py-1 rounded-full text-[11px] font-medium studio-subtle text-sec whitespace-nowrap">💔 Sad</button>
+            <button type="button" onclick="setPoetryTab('romantic', this)" class="poet-tab px-3 py-1 rounded-full text-[11px] font-medium studio-subtle text-sec whitespace-nowrap">❤️ Romantic</button>
+            <button type="button" onclick="setPoetryTab('islamic', this)" class="poet-tab px-3 py-1 rounded-full text-[11px] font-medium studio-subtle text-sec whitespace-nowrap">🕌 Islamic</button>
+          </div>
+
+          <div id="poetry-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-72 overflow-y-auto pr-1"></div>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 9: WHATSAPP DIRECT CHAT & LINK GENERATOR ==================== -->
+      <article id="tool-whatsapp" data-cat="urdu-social" data-keys="whatsapp direct chat link generator without saving number wa.me message"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">09 • URDU &amp; SOCIAL</span>
+              <h2 data-i18n="t9Head" class="font-serif font-bold text-xl sm:text-2xl">WhatsApp Direct Chat &amp; Link Generator</h2>
+              <p data-i18n="t9Sub" class="text-xs text-sec mt-0.5">Message any number on WhatsApp without saving it to your phone contacts.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-emerald-600 flex-shrink-0">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+          </div>
+
+          <div class="space-y-3 mb-4">
+            <div class="grid grid-cols-12 gap-2">
+              <div class="col-span-4">
+                <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Code</label>
+                <input type="text" id="wa-code" value="92" placeholder="92" class="w-full px-3 py-2 rounded-xl studio-input text-xs font-mono" />
+              </div>
+              <div class="col-span-8">
+                <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Phone Number</label>
+                <input type="tel" id="wa-number" placeholder="e.g. 3115414770" class="w-full px-3 py-2 rounded-xl studio-input text-xs font-mono" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Optional Pre-Filled Message</label>
+              <input type="text" id="wa-message" placeholder="Assalam-o-Alaikum! I want to talk..." class="w-full px-3 py-2 rounded-xl studio-input text-xs" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="launchWhatsAppChat()" class="py-2.5 rounded-xl btn-exec text-xs flex items-center justify-center gap-1.5">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>Open Chat</span>
+          </button>
+          <button type="button" onclick="copyWhatsAppUrl()" class="py-2.5 rounded-xl studio-subtle hover:border-accent text-xs font-semibold flex items-center justify-center gap-1.5 transition">
+            <i class="fa-regular fa-copy text-accent"></i>
+            <span>Copy wa.me Link</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- ==================== TOOL 10: EXACT AGE & JOB FORM DATE CALCULATOR ==================== -->
+      <article id="tool-age" data-cat="image-pdf" data-keys="exact age calculator date of birth cnic government job form years months days birthday"
+               class="tool-box lg:col-span-6 bento-card rounded-3xl p-5 sm:p-6 flex flex-col justify-between scroll-mt-20">
+        <div>
+          <div class="flex items-start justify-between gap-2 mb-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full font-mono text-[10px] font-semibold bg-accent-soft text-accent mb-1">10 • IMAGE &amp; PDF</span>
+              <h2 data-i18n="t10Head" class="font-serif font-bold text-xl sm:text-2xl">Exact Age &amp; Job Form Calculator</h2>
+              <p data-i18n="t10Sub" class="text-xs text-sec mt-0.5">Calculate exact Years, Months, Days, Total Days lived &amp; Next Birthday countdown.</p>
+            </div>
+            <div class="w-9 h-9 rounded-xl studio-subtle flex items-center justify-center text-accent flex-shrink-0">
+              <i class="fa-regular fa-calendar-check"></i>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="block font-mono text-[10px] text-mut mb-1 uppercase">Select Date of Birth</label>
+            <input type="date" id="dob-input" value="2004-01-15" onchange="computeAge()" class="w-full px-3 py-2 rounded-xl studio-input text-xs font-mono" />
+          </div>
+
+          <div class="studio-subtle rounded-2xl p-3.5 mb-3">
+            <div class="grid grid-cols-3 gap-2 text-center pb-2.5 border-b border-[var(--border-card)]">
+              <div>
+                <span id="age-y" class="block font-serif font-bold text-xl sm:text-2xl text-accent">22</span>
+                <span class="font-mono text-[10px] text-mut uppercase">Years</span>
+              </div>
+              <div>
+                <span id="age-m" class="block font-serif font-bold text-xl sm:text-2xl">10</span>
+                <span class="font-mono text-[10px] text-mut uppercase">Months</span>
+              </div>
+              <div>
+                <span id="age-d" class="block font-serif font-bold text-xl sm:text-2xl text-emerald-600">17</span>
+                <span class="font-mono text-[10px] text-mut uppercase">Days</span>
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-2 font-mono text-[11px] text-sec">
+              <span id="age-days-lived">Total Days Lived: 0</span>
+              <span id="age-bday-countdown" class="text-accent">Next Birthday: --</span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" onclick="copyAgeSummary()" class="w-full py-2.5 rounded-xl btn-exec text-xs flex items-center justify-center gap-1.5">
+          <i class="fa-regular fa-copy"></i>
+          <span>Copy Exact Age Summary</span>
+        </button>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-[var(--border-card)] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sec">
+    <div class="flex items-center gap-2">
+      <span class="font-serif font-bold text-[var(--text-primary)]">NAQASH TECH</span>
+      <span>— Mirza, Attock, Pakistan</span>
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-4 font-mono text-[11px]">
+      <a href="#top" class="hover:text-accent">Top</a>
+      <a href="https://wa.me/923115414770" target="_blank" rel="noopener noreferrer" class="hover:text-accent">WhatsApp: 03115414770</a>
+      <a href="mailto:naqash78780@gmail.com" class="hover:text-accent">naqash78780@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- ==================== PWA INSTALL MODAL & NOTIFICATION GUIDE ==================== -->
+  <div id="pwa-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+    <div class="bento-card rounded-3xl max-w-md w-full p-6 relative">
+      <button type="button" onclick="closePwaModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full studio-subtle flex items-center justify-center text-sec hover:text-accent">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="flex items-center gap-3 mb-4">
+        <img src="https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg"
+             alt="NAQASH Studio"
+             onerror="this.src='https://placehold.co/80x80/111827/eab308?text=NT'"
+             class="w-12 h-12 rounded-2xl object-cover border border-accent" />
+        <div>
+          <h3 class="font-serif font-bold text-lg">Install NAQASH TECH Studio</h3>
+          <p class="font-mono text-[11px] text-accent">Fast App Mode • Offline Ready</p>
+        </div>
+      </div>
+      <div class="space-y-2.5 text-xs text-sec mb-5">
+        <div class="studio-subtle p-3 rounded-xl">
+          <strong class="block text-[var(--text-primary)] mb-0.5"><i class="fa-brands fa-android text-emerald-600 mr-1.5"></i>Android (Chrome):</strong>
+          Tap the <strong class="font-mono">⋮</strong> menu in the top-right corner and choose <strong>"Add to Home screen"</strong> or <strong>"Install app"</strong>.
+        </div>
+        <div class="studio-subtle p-3 rounded-xl">
+          <strong class="block text-[var(--text-primary)] mb-0.5"><i class="fa-brands fa-apple text-accent mr-1.5"></i>iPhone / iPad (Safari):</strong>
+          Tap the <strong>Share</strong> button at the bottom and select <strong>"Add to Home Screen"</strong>.
+        </div>
+      </div>
+      <button type="button" onclick="confirmManualInstallNotification()" class="w-full py-2.5 rounded-xl btn-exec text-xs">
+        Enable Welcome Notification &amp; Close
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING TOAST / NOTIFICATION BANNER ==================== -->
+  <div id="toast-banner"
+       class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full btn-exec text-xs shadow-xl opacity-0 pointer-events-none transition-opacity duration-300 flex items-center gap-2 whitespace-nowrap">
+    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toast-msg">Done!</span>
+  </div>
+
+  <!-- ==================== COMPLETE CLIENT-SIDE JAVASCRIPT ==================== -->
+  <script>
+    // ==================== 1. TOAST & BROWSER NOTIFICATION SYSTEM ====================
+    let toastTimer = null;
+    function notifyUser(message, triggerPush = false) {
+      const banner = document.getElementById("toast-banner");
+      const msgEl = document.getElementById("toast-msg");
+      msgEl.textContent = message;
+      banner.classList.remove("opacity-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => banner.classList.add("opacity-0"), 3200);
+
+      if (triggerPush && "Notification" in window) {
+        if (Notification.permission === "granted") {
+          try {
+            new Notification("NAQASH TECH Classic Studio", {
+              body: message,
+              icon: "https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg"
+            });
+          } catch (e) {}
+        } else if (Notification.permission !== "denied") {
+          Notification.requestPermission().then(perm => {
+            if (perm === "granted") {
+              try {
+                new Notification("NAQASH TECH Classic Studio", {
+                  body: message,
+                  icon: "https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg"
+                });
+              } catch (e) {}
+            }
+          });
+        }
+      }
+    }
+
+    function copyString(text, successMsg = "Copied to clipboard!") {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => notifyUser(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        notifyUser(successMsg);
+      } catch (e) {
+        notifyUser("Please copy manually.");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function copyElementText(id, msg) {
+      const el = document.getElementById(id);
+      if (el) copyString(el.innerText, msg);
+    }
+
+    // ==================== 2. 3-WAY CLASSIC THEME SWITCHER ====================
+    function applyTheme(theme) {
+      document.body.setAttribute("data-theme", theme);
+      localStorage.setItem("naqash_classic_theme", theme);
+
+      ["pearl", "royal", "midnight"].forEach(t => {
+        const btn = document.getElementById("btn-theme-" + t);
+        if (!btn) return;
+        if (t === theme) {
+          btn.classList.add("btn-exec");
+          btn.classList.remove("text-sec");
+        } else {
+          btn.classList.remove("btn-exec");
+          btn.classList.add("text-sec");
+        }
+      });
+    }
+
+    // ==================== 3. BILINGUAL EN / اردو TOGGLE ====================
+    let activeLang = "en";
+    const i18nData = {
+      en: {
+        installApp: "Install App",
+        heroTag: "NAQASH TECH STUDIO • 100% Free & Private Browser Tools",
+        heroHeading: 'Essential Digital Utilities, <span class="italic text-accent">Refined.</span>',
+        heroSub: "Convert photos to PDF, compress KB size, create luxury DP frames, style gaming nicknames, download YouTube HD thumbnails, generate QR codes, copy 2-line Urdu poetry, chat on WhatsApp without saving numbers, and calculate exact age.",
+        catAll: "All Tools (10)",
+        catImgPdf: '<i class="fa-regular fa-file-pdf mr-1.5 text-accent"></i>Image &amp; PDF',
+        catCreator: '<i class="fa-solid fa-wand-magic-sparkles mr-1.5 text-accent"></i>Creator &amp; Gaming',
+        catUrdu: '<i class="fa-solid fa-feather-pointed mr-1.5 text-accent"></i>Urdu &amp; Social',
+        vipBannerText: "Custom Websites, Admin Panels, Named Android APKs, 4K Video Editing &amp; Social Media Growth",
+        t1Head: "Photo to PDF Converter",
+        t1Sub: "Select one or multiple photos and generate a high-quality PDF file instantly.",
+        t2Head: "Image Compressor in KB",
+        t2Sub: "Reduce photo size in KB for online forms, CNIC uploads, and fast sharing.",
+        t3Head: "Luxury &amp; Classic DP Frame Maker",
+        t3Sub: "Add royal gold, emerald, or glowing rings with a custom badge to your profile DP.",
+        t4Head: "Stylish Fonts &amp; Gaming Nicknames",
+        t4Sub: "Generate 20+ fancy Unicode fonts &amp; VIP gaming symbols for Ludo Star, PUBG &amp; TikTok.",
+        t5Head: "YouTube HD Thumbnail Downloader",
+        t5Sub: "Extract MaxRes (1280x720), HQ (480x360), and MQ thumbnails from any YouTube/Shorts URL.",
+        t6Head: "Custom QR Code Generator",
+        t6Sub: "Generate scannable QR codes for WhatsApp links, websites, or text in custom colors.",
+        t7Head: "Viral Hashtags &amp; VIP Bio Studio",
+        t7Sub: "Generate 25 trending hashtags and 4 copy-ready VIP profile bios for TikTok &amp; IG.",
+        t8Head: "Urdu Poetry &amp; WhatsApp Status Studio",
+        t8Sub: "Search &amp; copy 20+ 2-line Urdu shayari verses in Nastaliq script or share to WhatsApp.",
+        t9Head: "WhatsApp Direct Chat &amp; Link Generator",
+        t9Sub: "Message any number on WhatsApp without saving it to your phone contacts.",
+        t10Head: "Exact Age &amp; Job Form Calculator",
+        t10Sub: "Calculate exact Years, Months, Days, Total Days lived &amp; Next Birthday countdown."
+      },
+      ur: {
+        installApp: "ایپ انسٹال",
+        heroTag: "نقاش ٹیک اسٹوڈیو • 100% مفت اور محفوظ آن لائن ٹولز",
+        heroHeading: 'جدید ڈیجیٹل ٹولز، <span class="italic text-accent">نئے انداز میں۔</span>',
+        heroSub: "تصاویر کو پی ڈی ایف میں بدلیں، فوٹو کا سائز کم کریں، وی آئی پی ڈی پی فریم بنائیں، اسٹائلش گیمنگ نام، یوٹیوب تھمب نیل، کیو آر کوڈ، اردو شاعری، بغیر نمبر سیو کیے واٹس ایپ میسج اور عمر کا حساب لگائیں۔",
+        catAll: "تمام ٹولز (10)",
+        catImgPdf: '<i class="fa-regular fa-file-pdf mr-1.5 text-accent"></i>امیج اور پی ڈی ایف',
+        catCreator: '<i class="fa-solid fa-wand-magic-sparkles mr-1.5 text-accent"></i>کریئیٹر اور گیمنگ',
+        catUrdu: '<i class="fa-solid fa-feather-pointed mr-1.5 text-accent"></i>اردو اور سوشل',
+        vipBannerText: "کسٹم ویب سائٹس، ایڈمن پینل، اپنے نام کی ایپ (APK) اور 4K ویڈیو ایڈیٹنگ کے لیے رابطہ کریں",
+        t1Head: "فوٹو ٹو پی ڈی ایف کنورٹر (Photo to PDF)",
+        t1Sub: "ایک یا ایک سے زیادہ تصاویر کو جوڑ کر بہترین کوالٹی کی PDF فائل بنائیں۔",
+        t2Head: "امیج کمپریسر (تصویر کا سائز KB میں کم کریں)",
+        t2Sub: "شناختی کارڈ، آن لائن فارم اور تیز شیئرنگ کے لیے تصویر کا سائز کم کریں۔",
+        t3Head: "لگژری ڈی پی فریم میکر (DP Frame)",
+        t3Sub: "اپنی پروفائل تصویر پر گولڈن اور کلاسک بارڈر اور اپنا نام لگائیں۔",
+        t4Head: "اسٹائلش فونٹس اور گیمنگ نام",
+        t4Sub: "لوڈو اسٹار، پب جی، فری فائر اور ٹک ٹاک کے لیے 20+ وی آئی پی نام بنائیں۔",
+        t5Head: "یوٹیوب ایچ ڈی تھمب نیل ڈاؤنلوڈر",
+        t5Sub: "کسی بھی یوٹیوب ویڈیو یا شارٹس کا لنک پیسٹ کرکے Full HD تھمب نیل ڈاؤنلوڈ کریں۔",
+        t6Head: "کسٹم کیو آر کوڈ جنریٹر (QR Code)",
+        t6Sub: "واٹس ایپ لنک، ویب سائٹ یا ٹیکسٹ کا اسکین ہونے والا QR کوڈ بنائیں۔",
+        t7Head: "وائرل ہیش ٹیگز اور وی آئی پی بائیو",
+        t7Sub: "ٹک ٹاک اور انسٹاگرام کے لیے 25 ٹرینڈنگ ہیش ٹیگز اور 4 اسٹائلش بائیو کاپی کریں۔",
+        t8Head: "اردو شاعری اور واٹس ایپ اسٹیٹس اسٹوڈیو",
+        t8Sub: "ایٹیٹیوڈ، اداس، رومانوی اور اسلامی دو سطری شاعری کاپی اور شیئر کریں۔",
+        t9Head: "واٹس ایپ ڈائریکٹ چیٹ (بغیر نمبر سیو کیے)",
+        t9Sub: "موبائل میں نمبر سیو کیے بغیر کسی بھی نمبر پر براہِ راست واٹس ایپ میسج بھیجیں۔",
+        t10Head: "عمر اور جاب فارم کیلکولیٹر (Age Calculator)",
+        t10Sub: "سرکاری نوکریوں اور فارم کے لیے اپنی درست عمر سال، مہینے اور دنوں میں معلوم کریں۔"
+      }
+    };
+
+    function toggleLanguage() {
+      activeLang = activeLang === "en" ? "ur" : "en";
+      const dict = i18nData[activeLang];
+      document.getElementById("lbl-en").className = activeLang === "en" ? "font-mono text-accent font-bold" : "font-mono text-sec";
+      document.getElementById("lbl-ur").className = activeLang === "ur" ? "font-urdu text-xs text-accent font-bold" : "font-urdu text-xs text-sec";
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      notifyUser(activeLang === "ur" ? "اردو زبان فعال کر دی گئی ہے" : "Switched to English");
+    }
+
+    // ==================== 4. PWA INSTALL APP & WELCOME NOTIFICATION ====================
+    let deferredInstallEvent = null;
+
+    function setupPwa() {
+      const manifestData = {
+        name: "NAQASH TECH Classic Studio",
+        short_name: "NAQASH Studio",
+        description: "10-in-1 Free Browser Tools & Creator Hub by NAQASH TECH",
+        start_url: window.location.href,
+        display: "standalone",
+        background_color: "#faf8f5",
+        theme_color: "#b45309",
+        icons: [
+          {
+            src: "https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg",
+            sizes: "512x512",
+            type: "image/jpeg"
+          }
+        ]
+      };
+      const blob = new Blob([JSON.stringify(manifestData)], { type: "application/manifest+json" });
+      const manifestLink = document.getElementById("pwa-manifest-link");
+      if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
+
+      if ("serviceWorker" in navigator) {
+        const swScript = `
+          self.addEventListener('install', e => self.skipWaiting());
+          self.addEventListener('activate', e => e.waitUntil(clients.claim()));
+          self.addEventListener('fetch', e => e.respondWith(fetch(e.request).catch(() => caches.match(e.request))));
+        `;
+        const swBlob = new Blob([swScript], { type: "application/javascript" });
+        navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+      }
+
+      window.addEventListener("beforeinstallprompt", e => {
+        e.preventDefault();
+        deferredInstallEvent = e;
+      });
+
+      window.addEventListener("appinstalled", () => {
+        notifyUser("Welcome to NAQASH TECH Classic Studio App!", true);
+      });
+    }
+
+    async function handleInstallClick() {
+      if (deferredInstallEvent) {
+        deferredInstallEvent.prompt();
+        const result = await deferredInstallEvent.userChoice;
+        if (result.outcome === "accepted") {
+          notifyUser("NAQASH TECH Studio installed! Welcome!", true);
+        }
+        deferredInstallEvent = null;
+      } else {
+        const modal = document.getElementById("pwa-modal");
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      }
+    }
+
+    function closePwaModal() {
+      const modal = document.getElementById("pwa-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function confirmManualInstallNotification() {
+      closePwaModal();
+      notifyUser("Welcome to NAQASH TECH Classic Studio!", true);
+    }
+
+    // ==================== 5. LIVE SEARCH & CATEGORY FILTERS ====================
+    let selectedCategory = "all";
+
+    function selectCategory(cat, btn) {
+      selectedCategory = cat;
+      document.querySelectorAll(".cat-pill").forEach(p => {
+        p.classList.remove("btn-exec", "font-semibold");
+        p.classList.add("studio-subtle", "text-sec", "font-medium");
+      });
+      if (btn) {
+        btn.classList.remove("studio-subtle", "text-sec", "font-medium");
+        btn.classList.add("btn-exec", "font-semibold");
+      }
+      filterTools();
+    }
+
+    function filterTools() {
+      const q = document.getElementById("tool-search-input").value.trim().toLowerCase();
+      const clearBtn = document.getElementById("search-clear-btn");
+      clearBtn.classList.toggle("hidden", q.length === 0);
+
+      let visibleCount = 0;
+      document.querySelectorAll(".tool-box").forEach(card => {
+        const cat = card.getAttribute("data-cat");
+        const keys = (card.getAttribute("data-keys") + " " + card.innerText).toLowerCase();
+        const catOk = selectedCategory === "all" || cat === selectedCategory;
+        const queryOk = !q || keys.includes(q);
+        const show = catOk && queryOk;
+        card.classList.toggle("hidden", !show);
+        if (show) visibleCount++;
+      });
+
+      document.getElementById("empty-search-state").classList.toggle("hidden", visibleCount > 0);
+    }
+
+    function resetToolSearch() {
+      document.getElementById("tool-search-input").value = "";
+      const firstPill = document.querySelector(".cat-pill");
+      selectCategory("all", firstPill);
+    }
+
+    // ==================== 6. TOOL 1: PHOTO TO PDF CONVERTER ====================
+    let pdfImagesList = [];
+
+    function onPdfFilesSelected(e) {
+      const files = Array.from(e.target.files || []);
+      if (!files.length) return;
+      files.forEach(file => {
+        const reader = new FileReader();
+        reader.onload = ev => {
+          pdfImagesList.push({ name: file.name, dataUrl: ev.target.result });
+          renderPdfThumbs();
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function renderPdfThumbs() {
+      const box = document.getElementById("pdf-thumbs");
+      document.getElementById("pdf-count").textContent = `${pdfImagesList.length} photo(s) ready`;
+      box.innerHTML = pdfImagesList.map((img, i) => `
+        <div class="relative rounded-xl overflow-hidden border border-[var(--border-card)] h-16">
+          <img src="${img.dataUrl}" alt="Page ${i + 1}" class="w-full h-full object-cover" />
+          <span class="absolute bottom-0.5 left-1 bg-black/75 text-white font-mono text-[9px] px-1 rounded">#${i + 1}</span>
+        </div>
+      `).join("");
+    }
+
+    function resetPdfTool() {
+      pdfImagesList = [];
+      document.getElementById("pdf-files").value = "";
+      renderPdfThumbs();
+    }
+
+    async function generatePdfDownload() {
+      if (!pdfImagesList.length) {
+        notifyUser("Please select at least 1 image first!");
+        return;
+      }
+      if (!window.jspdf || !window.jspdf.jsPDF) {
+        notifyUser("PDF library is loading, please try again in a moment.");
+        return;
+      }
+      const { jsPDF } = window.jspdf;
+      const orient = document.getElementById("pdf-orient").value;
+      const doc = new jsPDF({ orientation: orient, unit: "mm", format: "a4" });
+      const pageW = doc.internal.pageSize.getWidth();
+      const pageH = doc.internal.pageSize.getHeight();
+      const margin = 10;
+
+      for (let i = 0; i < pdfImagesList.length; i++) {
+        if (i > 0) doc.addPage();
+        const imgObj = await loadImgElement(pdfImagesList[i].dataUrl);
+        const availW = pageW - margin * 2;
+        const availH = pageH - margin * 2;
+        const ratio = Math.min(availW / imgObj.width, availH / imgObj.height);
+        const w = imgObj.width * ratio;
+        const h = imgObj.height * ratio;
+        const x = (pageW - w) / 2;
+        const y = (pageH - h) / 2;
+        const fmt = pdfImagesList[i].dataUrl.startsWith("data:image/png") ? "PNG" : "JPEG";
+        doc.addImage(pdfImagesList[i].dataUrl, fmt, x, y, w, h);
+      }
+
+      const rawName = document.getElementById("pdf-name").value.trim() || "NAQASH_TECH_Document";
+      doc.save(rawName.replace(/[^a-zA-Z0-9_-]/g, "_") + ".pdf");
+      notifyUser("PDF generated & downloaded!", true);
+    }
+
+    function loadImgElement(src) {
+      return new Promise(resolve => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.src = src;
+      });
+    }
+
+    // ==================== 7. TOOL 2: IMAGE COMPRESSOR IN KB ====================
+    let compSourceImg = null;
+    let compOrigBytes = 0;
+    let compResultUrl = "";
+    let compFileName = "NAQASH_Compressed";
+
+    function onCompressSelected(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      compOrigBytes = file.size;
+      compFileName = file.name.replace(/\.[^/.]+$/, "") + "_compressed";
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const im = new Image();
+        im.onload = () => {
+          compSourceImg = im;
+          runImageCompression();
+        };
+        im.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function runImageCompression() {
+      const qual = parseInt(document.getElementById("comp-qual").value, 10);
+      document.getElementById("comp-qual-val").textContent = qual + "%";
+      if (!compSourceImg) return;
+
+      const maxW = parseInt(document.getElementById("comp-width").value, 10);
+      let w = compSourceImg.width;
+      let h = compSourceImg.height;
+      if (w > maxW) {
+        h = Math.round((h * maxW) / w);
+        w = maxW;
+      }
+
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, w, h);
+      ctx.drawImage(compSourceImg, 0, 0, w, h);
+
+      compResultUrl = canvas.toDataURL("image/jpeg", qual / 100);
+      const newBytes = Math.round((compResultUrl.length - "data:image/jpeg;base64,".length) * 0.75);
+      const savedPct = Math.max(0, Math.round(((compOrigBytes - newBytes) / compOrigBytes) * 100));
+
+      document.getElementById("comp-stats").classList.remove("hidden");
+      document.getElementById("comp-orig-kb").textContent = (compOrigBytes / 1024).toFixed(1) + " KB";
+      document.getElementById("comp-new-kb").textContent = (newBytes / 1024).toFixed(1) + " KB";
+      document.getElementById("comp-saved").textContent = savedPct + "%";
+    }
+
+    function downloadCompressedImg() {
+      if (!compResultUrl) {
+        notifyUser("Please upload an image first!");
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = compResultUrl;
+      a.download = compFileName + ".jpg";
+      a.click();
+      notifyUser("Compressed JPG downloaded!", true);
+    }
+
+    // ==================== 8. TOOL 3: LUXURY & CLASSIC DP FRAME MAKER ====================
+    let dpAvatarImg = null;
+    const defaultAvatar = new Image();
+    defaultAvatar.crossOrigin = "anonymous";
+    defaultAvatar.onload = () => {
+      dpAvatarImg = defaultAvatar;
+      renderDpCanvas();
+    };
+    defaultAvatar.src = "https://i.ibb.co/9Jw390J/file-0000000006b882079efe4524ea52b723.jpg";
+
+    function onDpFileUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const im = new Image();
+        im.onload = () => {
+          dpAvatarImg = im;
+          renderDpCanvas();
+        };
+        im.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderDpCanvas() {
+      const canvas = document.getElementById("dp-canvas");
+      const ctx = canvas.getContext("2d");
+      const size = canvas.width;
+      const cx = size / 2;
+      const cy = size / 2;
+      const style = document.getElementById("dp-style").value;
+      const badge = document.getElementById("dp-badge-text").value.trim();
+
+      ctx.clearRect(0, 0, size, size);
+
+      const themes = {
+        royalGold: { bg: "#141210", c1: "#ca8a04", c2: "#facc15", pill: "#ca8a04", text: "#141210" },
+        cyberEmerald: { bg: "#071a14", c1: "#059669", c2: "#34d399", pill: "#10b981", text: "#04130e" },
+        execPlatinum: { bg: "#0f172a", c1: "#64748b", c2: "#e2e8f0", pill: "#e2e8f0", text: "#0f172a" },
+        crimsonVip: { bg: "#1c0a0d", c1: "#b91c1c", c2: "#f87171", pill: "#dc2626", text: "#ffffff" },
+        dualGlow: { bg: "#111827", c1: "#eab308", c2: "#10b981", pill: "#eab308", text: "#111827" }
+      };
+      const t = themes[style] || themes.royalGold;
+
+      // Backdrop circle
+      ctx.fillStyle = t.bg;
+      ctx.beginPath();
+      ctx.arc(cx, cy, cx - 8, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Outer gradient ring
+      const grad = ctx.createLinearGradient(0, 0, size, size);
+      grad.addColorStop(0, t.c1);
+      grad.addColorStop(0.5, t.c2);
+      grad.addColorStop(1, t.c1);
+
+      ctx.strokeStyle = grad;
+      ctx.lineWidth = 22;
+      ctx.beginPath();
+      ctx.arc(cx, cy, cx - 22, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Avatar image
+      const imgR = cx - 42;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(cx, cy, imgR, 0, Math.PI * 2);
+      ctx.clip();
+      if (dpAvatarImg) {
+        const s = Math.min(dpAvatarImg.width, dpAvatarImg.height);
+        const sx = (dpAvatarImg.width - s) / 2;
+        const sy = (dpAvatarImg.height - s) / 2;
+        ctx.drawImage(dpAvatarImg, sx, sy, s, s, cx - imgR, cy - imgR, imgR * 2, imgR * 2);
+      }
+      ctx.restore();
+
+      // Optional bottom nameplate
+      if (badge) {
+        ctx.fillStyle = t.pill;
+        const bw = Math.min(320, badge.length * 16 + 56);
+        const bh = 40;
+        const bx = cx - bw / 2;
+        const by = size - 62;
+        ctx.beginPath();
+        ctx.roundRect(bx, by, bw, bh, 20);
+        ctx.fill();
+
+        ctx.fillStyle = t.text;
+        ctx.font = "bold 19px 'JetBrains Mono', monospace";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(badge.toUpperCase(), cx, by + bh / 2 + 1);
+      }
+    }
+
+    function downloadDpPng() {
+      const canvas = document.getElementById("dp-canvas");
+      const a = document.createElement("a");
+      a.href = canvas.toDataURL("image/png");
+      a.download = "NAQASH_TECH_DP_Frame.png";
+      a.click();
+      notifyUser("HD DP Frame PNG downloaded!", true);
+    }
+
+    // ==================== 9. TOOL 4: STYLISH FONTS & GAMING NICKNAMES ====================
+    const unicodeMaps = [
+      { label: "Gothic Fraktur", upper: "𝔄𝔅ℭ𝔇𝔈𝔉𝔊ℌℑ𝔍𝔎𝔏𝔐𝔑𝔒𝔓𝔔ℜ𝔖𝔗𝔘𝔙𝔚𝔛𝔜ℨ", lower: "𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷" },
+      { label: "Bold Fraktur", upper: "𝕬𝕭𝕮𝕯𝕰𝕱𝕲𝕳𝕴𝕵𝕶𝕷𝕸𝕹𝕺𝕻𝕼𝕽𝕾𝕿𝖀𝖁𝖂𝖃𝖄𝖅", lower: "𝖆𝖇𝖈𝖉𝖊𝖋𝖌𝖍𝖎𝖏𝖐𝖑𝖒𝖓𝖔𝖕𝖖𝖗𝖘𝖙𝖚𝖛𝖜𝖝𝖞𝖟" },
+      { label: "Double-Struck", upper: "𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ", lower: "𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫" },
+      { label: "Royal Script", upper: "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵", lower: "𝒶𝒷𝒸𝒹ℯ𝒻ℊ𝒽𝒾𝒿𝓀𝓁𝓂𝓃ℴ𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏" },
+      { label: "Bold Script", upper: "𝓐𝓑𝓒𝓓𝓔𝓕𝓖𝓗𝓘𝓙𝓚𝓛𝓜𝓝𝓞𝓟𝓠𝓡𝓢𝓣𝓤𝓥𝓦𝓧𝓨𝓩", lower: "𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃" },
+      { label: "Serif Bold Italic", upper: "𝑨𝑩𝑪𝑫𝑬𝑭𝑮𝑯𝑰𝑱𝑲𝑳𝑴𝑵𝑶𝑷𝑸𝑹𝑺𝑻𝑼𝑽𝑾𝑿𝒀𝒁", lower: "𝒂𝒃𝒄𝒅𝒆𝒇𝒈𝒉𝒊𝒋𝒌𝒍𝒎𝒏𝒐𝒑𝒒𝒓𝒔𝒕𝒖𝒗𝒘𝒙𝒚𝒛" },
+      { label: "Monospace Code", upper: "𝙰𝙱𝙲𝙳𝙴𝙵𝙶𝙷𝙸𝙹𝙺𝙻𝙼𝙽𝙾𝙿𝚀𝚁𝚂𝚃𝚄𝚅𝚆𝚇𝚈𝚉", lower: "𝚊𝚋𝚌𝚍𝚎𝚏𝚐𝚑𝚒𝚓𝚔𝚕𝚖𝚗𝚘𝚙𝚚𝚛𝚜𝚝𝚞𝚟𝚠𝚡𝚢𝚣" },
+      { label: "Bubble Circles", upper: "ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ", lower: "ⓐⓑⓒⓓⓔⓕⓖⓗⓘⓙⓚⓛⓜⓝⓞⓟⓠⓡⓢⓣⓤⓥⓦⓧⓨⓩ" },
+      { label: "Dark Bubbles", upper: "🅐🅑🅒🅓🅔🅕🅖🅗🅘🅙🅚🅛🅜🅝🅞🅟🅠🅡🅢🅣🅤🅥🅦🅧🅨🅩", lower: "🅐🅑🅒🅓🅔🅕🅖🅗🅘🅙🅚🅛🅜🅝🅞🅟🅠🅡🅢🅣🅤🅥🅦🅧🅨🅩" },
+      { label: "Square Blocks", upper: "🄰🄱🄲🄳🄴🄵🄶🄷🄸🄹🄺🄻🄼🄽🄾🄿🅀🅁🅂🅃🅄🅅🅆🅇🅈🅉", lower: "🄰🄱🄲🄳🄴🄵🄶🄷🄸🄹🄺🄻🄼🄽🄾🄿🅀🅁🅂🅃🅄🅅🅆🅇🅈🅉" },
+      { label: "Solid Squares", upper: "🅰🅱🅲🅳🅴🅵🅶🅷🅸🅹🅺🅻🅼🅽🅾🅿🆀🆁🆂🆃🆄🆅🆆🆇🆈🆉", lower: "🅰🅱🅲🅳🅴🅵🅶🅷🅸🅹🅺🅻🅼🅽🅾🅿🆀🆁🆂🆃🆄🆅🆆🆇🆈🆉" },
+      { label: "Small Caps", upper: "ᴀʙᴄᴅᴇғɢʜɪᴊᴋʟᴍɴᴏᴘǫʀsᴛᴜᴠᴡxʏᴢ", lower: "ᴀʙᴄᴅᴇғɢʜɪᴊᴋʟᴍɴᴏᴘǫʀsᴛᴜᴠᴡxʏᴢ" }
+    ];
+
+    const gamingTemplates = [
+      n => `꧁༒☬${n}☬༒꧂`,
+      n => `★彡[${n}]彡★`,
+      n => `♛ ${n} ♛`,
+      n => `⚡ ${n} ⚡`,
+      n => `父 ${n} 父`,
+      n => `『${n}』• VIP`,
+      n => `么 ${n} 么`,
+      n => `×͜× ${n} ×͜×`,
+      n => `亗 ${n} 亗`
+    ];
+
+    function transformUnicode(str, mapObj) {
+      const uArr = Array.from(mapObj.upper);
+      const lArr = Array.from(mapObj.lower);
+      return Array.from(str).map(ch => {
+        const code = ch.charCodeAt(0);
+        if (code >= 65 && code <= 90) return uArr[code - 65] || ch;
+        if (code >= 97 && code <= 122) return lArr[code - 97] || ch;
+        return ch;
+      }).join("");
+    }
+
+    function buildFancyFonts() {
+      const raw = document.getElementById("font-text-input").value.trim() || "NAQASH TECH";
+      const list = document.getElementById("fancy-fonts-list");
+      const items = [];
+
+      unicodeMaps.forEach(m => items.push({ tag: m.label, val: transformUnicode(raw, m) }));
+      const boldGothic = transformUnicode(raw, unicodeMaps[1]);
+      gamingTemplates.forEach((fn, idx) => items.push({ tag: `Gaming Tag #${idx + 1}`, val: fn(boldGothic) }));
+
+      list.innerHTML = items.map(it => {
+        const safe = it.val.replace(/'/g, "\\'");
+        return `
+          <div class="studio-subtle px-3 py-2 rounded-xl flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <span class="block font-mono text-[9px] text-mut uppercase">${it.tag}</span>
+              <span class="block text-xs sm:text-sm truncate">${it.val}</span>
+            </div>
+            <button type="button" onclick="copyString('${safe}', 'Stylish Name Copied!')"
+                    class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-mono text-[10px] font-semibold flex-shrink-0 hover:opacity-80">
+              Copy
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // ==================== 10. TOOL 5: YOUTUBE HD THUMBNAIL DOWNLOADER ====================
+    function parseYtId(url) {
+      const regex = /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?|shorts)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/i;
+      const m = url.match(regex);
+      return m ? m[1] : null;
+    }
+
+    function extractYoutubeThumbs() {
+      const url = document.getElementById("yt-url-input").value.trim();
+      const vid = parseYtId(url);
+      const out = document.getElementById("yt-thumbs-output");
+      if (!vid) {
+        notifyUser("Please enter a valid YouTube video or Shorts URL!");
+        return;
+      }
+
+      const formats = [
+        { label: "Full HD (1280x720)", url: `https://img.youtube.com/vi/${vid}/maxresdefault.jpg` },
+        { label: "HQ Standard (480x360)", url: `https://img.youtube.com/vi/${vid}/hqdefault.jpg` },
+        { label: "Medium Quality (320x180)", url: `https://img.youtube.com/vi/${vid}/mqdefault.jpg` }
+      ];
+
+      out.innerHTML = formats.map(f => `
+        <div class="studio-subtle p-2.5 rounded-2xl flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <img src="${f.url}" alt="${f.label}" class="w-20 h-12 object-cover rounded-lg border border-[var(--border-card)] flex-shrink-0" />
+            <div class="min-w-0">
+              <span class="block font-semibold text-xs truncate">${f.label}</span>
+              <span class="block font-mono text-[10px] text-mut">ID: ${vid}</span>
+            </div>
+          </div>
+          <a href="${f.url}" target="_blank" rel="noopener noreferrer" download="YT_${vid}.jpg"
+             onclick="notifyUser('Opening HD Thumbnail...')"
+             class="px-3 py-1.5 rounded-xl btn-exec text-[11px] flex-shrink-0">
+            Download
+          </a>
+        </div>
+      `).join("");
+    }
+
+    // ==================== 11. TOOL 6: CUSTOM QR CODE GENERATOR ====================
+    function buildQrCode() {
+      const container = document.getElementById("qrcode-box");
+      const text = document.getElementById("qr-text").value.trim() || "https://naqashtech.vercel.app";
+      const colorDark = document.getElementById("qr-color").value;
+      container.innerHTML = "";
+      if (window.QRCode) {
+        new QRCode(container, {
+          text: text,
+          width: 132,
+          height: 132,
+          colorDark: colorDark,
+          colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.H
+        });
+      }
+    }
+
+    function downloadQrCodePng() {
+      const container = document.getElementById("qrcode-box");
+      const canvas = container.querySelector("canvas");
+      const img = container.querySelector("img");
+      const src = canvas ? canvas.toDataURL("image/png") : (img ? img.src : "");
+      if (!src) {
+        notifyUser("QR Code is still generating...");
+        return;
+      }
+      const a = document.createElement("a");
+      a.href = src;
+      a.download = "NAQASH_TECH_QR.png";
+      a.click();
+      notifyUser("QR Code PNG downloaded!", true);
+    }
+
+    // ==================== 12. TOOL 7: VIRAL HASHTAGS & VIP BIO STUDIO ====================
+    const nicheLibrary = {
+      attitude: {
+        tags: "#attitude #royalattitude #kingstatus #bossmindset #sigmarules #attitudeboy #viralreels #fyp #pakistan #trending #swag #unstoppable #luxury #mindset #respect #lionmindset #fearless #selfmade #hustle #legend #alphamale #power #status #viral #foryou",
+        bios: [
+          "👑 Born to express, not to impress | Royal Mindset",
+          "⚡ My life, my rules, my attitude — No apologies.",
+          "🦁 Silent moves, loud success | Attock, Pakistan",
+          "🔥 I don't follow the crowd; I lead my own empire."
+        ]
+      },
+      tech: {
+        tags: "#naqashtech #webdeveloper #coding #techpakistan #softwareengineer #appdeveloper #ai #cybersecurity #programming #html #javascript #startup #digitalagency #techreels #fyp #innovation #developerlife #gadgets #android #webdesign #code #futuretech #viral #foryou #pakistan",
+        bios: [
+          "💻 Founder @ NAQASH TECH | Web, App & AI Solutions",
+          "🚀 Turning complex ideas into sleek digital products.",
+          "⚡ Full-Stack Creator • Custom APKs • Digital Store",
+          "📩 DM for Custom Websites & Admin Panels | 24/7"
+        ]
+      },
+      editing: {
+        tags: "#videoediting #capcut #alightmotion #4kedit #vfx #transition #velocityedit #tiktokedit #reelsedit #editor #cinematic #colorgrading #slowmo #trendingedits #fyp #foryou #viral #kashieditz #premierepro #aftereffects #editz #statusedit #hdstatus #creator #pakistan",
+        bios: [
+          "🎬 4K Velocity & Cinematic Video Editor | DM for Orders",
+          "✨ Transforming raw clips into viral masterpieces.",
+          "🔥 CapCut • Alight Motion • Custom 4K Edits",
+          "⚡ Creating scroll-stopping reels every single day."
+        ]
+      },
+      fitness: {
+        tags: "#fitness #gymmotivation #workout #bodybuilding #fitlife #gymlover #healthylifestyle #training #muscle #strength #discipline #fitnessgoals #pakistanfitness #fitfam #noexcuses #grind #cardio #shredded #gymrat #motivation #fyp #viral #foryou #athlete #transform",
+        bios: [
+          "💪 Discipline over motivation | Building strength daily.",
+          "🏋️‍♂️ Train insane or remain the same | Fitness Journey",
+          "🔥 Sweating today for a stronger tomorrow.",
+          "⚡ Consistency • Strength • Mindset"
+        ]
+      },
+      islamic: {
+        tags: "#islamicstatus #quran #allah #muhammad #jummahmubarak #dua #sabar #islamicreminders #deen #sunnah #namaz #alhamdulillah #subhanallah #islamicquotes #muslim #peace #akhirah #tawakkul #urduislamic #fyp #viral #foryou #hadees #faith #pakistan",
+        bios: [
+          "🕌 Alhamdulillah for everything | Tawakkul in Allah",
+          "✨ Sabar & Shukar — Peace begins with prayer.",
+          "📖 Seeking knowledge, spreading kindness & Deen.",
+          "🤲 May Allah guide us all to the straight path."
+        ]
+      },
+      love: {
+        tags: "#love #aesthetic #urdupoetry #shayari #romantic #feelings #heart #vibes #couplegoals #poetrylovers #sadstatus #whatsappstatus #fyp #viral #foryou #emotions #soulmate #memories #truelove #deepquotes #trending #reels #urdu #pakistan #lovequotes",
+        bios: [
+          "❤️ Lost in poetry, music & midnight thoughts.",
+          "✨ Aesthetic soul with a heart full of stories.",
+          "🌙 Writing feelings that words can barely hold.",
+          "💫 Simple heart, deep emotions."
+        ]
+      }
+    };
+
+    function renderHashtagsAndBios() {
+      const cat = document.getElementById("bio-category").value;
+      const entry = nicheLibrary[cat] || nicheLibrary.attitude;
+      document.getElementById("hashtags-output").textContent = entry.tags;
+
+      document.getElementById("bios-output").innerHTML = entry.bios.map(b => {
+        const safe = b.replace(/'/g, "\\'");
+        return `
+          <div class="studio-subtle px-3 py-2 rounded-xl flex items-center justify-between gap-2">
+            <span class="text-xs">${b}</span>
+            <button type="button" onclick="copyString('${safe}', 'VIP Bio Copied!')"
+                    class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-mono text-[10px] font-semibold flex-shrink-0">
+              Copy
+            </button>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // ==================== 13. TOOL 8: URDU POETRY & WHATSAPP STATUS STUDIO ====================
+    const urduVerses = [
+      { cat: "attitude", ur: "ہم وہ نہیں جو بھیڑ کا حصہ بن جائیں\nہم جہاں کھڑے ہوتے ہیں قطار وہاں سے شروع ہوتی ہے", rom: "Hum woh nahi jo bheer ka hissa ban jayein" },
+      { cat: "attitude", ur: "شیر کی خاموشی کو کمزوری مت سمجھنا\nجب دھاڑتا ہے تو جنگل کانپ اٹھتا ہے", rom: "Sher ki khamoshi ko kamzori mat samajhna" },
+      { cat: "attitude", ur: "اپنا معیار اتنا بلند رکھو\nکہ ہر کوئی تمہیں خریدنے کی اوقات نہ رکھے", rom: "Apna mayar itna buland rakho" },
+      { cat: "attitude", ur: "وقت بدلتا ہے تو سب بدل جاتے ہیں\nمگر ہم وہ ہیں جو وقت کو بدل کر رکھ دیتے ہیں", rom: "Waqt badalta hai to sab badal jate hain" },
+      { cat: "attitude", ur: "ہمیں گرانے کی کوشش وہی کرتے ہیں\nجو ہمارے برابر چلنے کی ہمت نہیں رکھتے", rom: "Humein girane ki koshish wohi karte hain" },
+      { cat: "sad", ur: "دل کی باتیں لبوں پر لا کر اب کیا فائدہ\nجب سننے والا ہی اب ہمارا نہ رہا", rom: "Dil ki baatein labon par la kar ab kya faida" },
+      { cat: "sad", ur: "کتنے عجیب ہیں یہ زمانے کے لوگ\nمسکراتا چہرہ دیکھ کر سمجھتے ہیں کوئی غم نہیں", rom: "Kitne ajeeb hain yeh zamane ke log" },
+      { cat: "sad", ur: "یادوں کا بوجھ اب اٹھایا نہیں جاتا\nجو بچھڑ گیا اسے بھلایا نہیں جاتا", rom: "Yaadon ka bojh ab uthaya nahi jata" },
+      { cat: "sad", ur: "خاموشی بھی ایک زبان ہوتی ہے\nجو ہر کسی کی سمجھ میں نہیں آتی", rom: "Khamoshi bhi ek zuban hoti hai" },
+      { cat: "sad", ur: "وقت نے سکھا دیا تنہا جینا\nورنہ ہم بھی کبھی محفلوں کی جان ہوا کرتے تھے", rom: "Waqt ne sikha diya tanha jeena" },
+      { cat: "romantic", ur: "تیری مسکراہٹ میری زندگی کی رونق ہے\nتیرے بغیر ہر خوشی ادھوری سی لگتی ہے", rom: "Teri muskurahat meri zindagi ki raunaq hai" },
+      { cat: "romantic", ur: "محبت لفظوں کی محتاج نہیں ہوتی\nیہ تو آنکھوں سے دل میں اتر جاتی ہے", rom: "Muhabbat lafzon ki mohtaj nahi hoti" },
+      { cat: "romantic", ur: "تم مل گئے تو یوں لگا جیسے\nساری کائنات میری مٹھی میں آ گئی ہو", rom: "Tum mil gaye to yun laga jaise" },
+      { cat: "romantic", ur: "چاندنی رات میں تیرا خیال آتا ہے\nاور دل کو ایک عجیب سا سکون مل جاتا ہے", rom: "Chandni raat mein tera khayal aata hai" },
+      { cat: "romantic", ur: "ہر دعا میں تیرا ہی نام شامل ہے\nتو ہی میری چاہت اور تو ہی میری منزل ہے", rom: "Har dua mein tera hi naam shamil hai" },
+      { cat: "islamic", ur: "صبر کا دامن کبھی ہاتھ سے نہ چھوڑنا\nبے شک اللہ صبر کرنے والوں کے ساتھ ہے", rom: "Sabar ka daman kabhi hath se na chorna" },
+      { cat: "islamic", ur: "توکل اگر اللہ پر سچا ہو\nتو ناممکن بھی ممکن ہو جاتا ہے", rom: "Tawakkul agar Allah par sacha ho" },
+      { cat: "islamic", ur: "نماز دل کا سکون اور روح کی غذا ہے\nاسے کبھی قضا نہ ہونے دینا", rom: "Namaz dil ka sukoon aur rooh ki ghiza hai" },
+      { cat: "islamic", ur: "جو اللہ کے فیصلوں پر راضی رہتا ہے\nاللہ اسے ہر غم سے آزاد کر دیتا ہے", rom: "Jo Allah ke faislon par razi rehta hai" },
+      { cat: "islamic", ur: "درود پاک کی کثرت زندگی میں برکت\nاور آخرت میں نجات کا ذریعہ ہے", rom: "Durood Pak ki kasrat zindagi mein barkat" }
+    ];
+
+    let activePoetryTab = "all";
+
+    function setPoetryTab(tab, btn) {
+      activePoetryTab = tab;
+      document.querySelectorAll(".poet-tab").forEach(p => {
+        p.classList.remove("btn-exec", "font-semibold");
+        p.classList.add("studio-subtle", "text-sec", "font-medium");
+      });
+      if (btn) {
+        btn.classList.remove("studio-subtle", "text-sec", "font-medium");
+        btn.classList.add("btn-exec", "font-semibold");
+      }
+      renderUrduPoetry();
+    }
+
+    function renderUrduPoetry() {
+      const q = document.getElementById("poetry-search").value.trim().toLowerCase();
+      const grid = document.getElementById("poetry-list");
+      const matches = urduVerses.filter(v => {
+        const catOk = activePoetryTab === "all" || v.cat === activePoetryTab;
+        const qOk = !q || v.ur.includes(q) || v.rom.toLowerCase().includes(q) || v.cat.includes(q);
+        return catOk && qOk;
+      });
+
+      if (!matches.length) {
+        grid.innerHTML = `<div class="col-span-2 text-center py-6 text-xs text-sec">No matching poetry found.</div>`;
+        return;
+      }
+
+      grid.innerHTML = matches.map(v => {
+        const encoded = encodeURIComponent(v.ur + "\n— NAQASH TECH Studio");
+        const safe = v.ur.replace(/\n/g, "\\n").replace(/'/g, "\\'");
+        return `
+          <div class="studio-subtle p-3.5 rounded-2xl flex flex-col justify-between gap-2.5">
+            <p dir="rtl" class="font-urdu text-sm sm:text-base leading-loose text-right whitespace-pre-line">${v.ur}</p>
+            <div class="flex items-center justify-between pt-2 border-t border-[var(--border-card)]">
+              <span class="font-mono text-[9px] uppercase text-mut">${v.cat}</span>
+              <div class="flex items-center gap-1.5">
+                <button type="button" onclick="copyString('${safe}', 'Urdu Poetry Copied!')"
+                        class="px-2.5 py-1 rounded-lg bg-accent-soft text-accent font-mono text-[10px] font-semibold">
+                  Copy
+                </button>
+                <a href="https://wa.me/?text=${encoded}" target="_blank" rel="noopener noreferrer"
+                   class="px-2.5 py-1 rounded-lg bg-emerald-600/15 text-emerald-600 font-mono text-[10px] font-semibold">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // ==================== 14. TOOL 9: WHATSAPP DIRECT CHAT & LINK GENERATOR ====================
+    function getDirectWaLink() {
+      const code = document.getElementById("wa-code").value.replace(/\D/g, "") || "92";
+      let num = document.getElementById("wa-number").value.replace(/\D/g, "");
+      if (!num) return null;
+      if (num.startsWith("0")) num = num.substring(1);
+      const msg = document.getElementById("wa-message").value.trim();
+      const base = `https://wa.me/${code}${num}`;
+      return msg ? `${base}?text=${encodeURIComponent(msg)}` : base;
+    }
+
+    function launchWhatsAppChat() {
+      const url = getDirectWaLink();
+      if (!url) {
+        notifyUser("Please enter a valid phone number!");
+        return;
+      }
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function copyWhatsAppUrl() {
+      const url = getDirectWaLink();
+      if (!url) {
+        notifyUser("Please enter a valid phone number!");
+        return;
+      }
+      copyString(url, "Direct wa.me Link Copied!");
+    }
+
+    // ==================== 15. TOOL 10: EXACT AGE & JOB FORM CALCULATOR ====================
+    function computeAge() {
+      const dobVal = document.getElementById("dob-input").value;
+      if (!dobVal) return;
+
+      const dob = new Date(dobVal + "T00:00:00");
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+      if (dob > today) {
+        notifyUser("Date of birth cannot be in the future!");
+        return;
+      }
+
+      let years = today.getFullYear() - dob.getFullYear();
+      let months = today.getMonth() - dob.getMonth();
+      let days = today.getDate() - dob.getDate();
+
+      if (days < 0) {
+        months--;
+        const prevDays = new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+        days += prevDays;
+      }
+      if (months < 0) {
+        years--;
+        months += 12;
+      }
+
+      const livedDays = Math.floor((today - dob) / (1000 * 60 * 60 * 24));
+      let nextBday = new Date(today.getFullYear(), dob.getMonth(), dob.getDate());
+      if (nextBday < today) nextBday.setFullYear(today.getFullYear() + 1);
+      const bdayDays = Math.ceil((nextBday - today) / (1000 * 60 * 60 * 24));
+
+      document.getElementById("age-y").textContent = years;
+      document.getElementById("age-m").textContent = months;
+      document.getElementById("age-d").textContent = days;
+      document.getElementById("age-days-lived").textContent = `Total Days Lived: ${livedDays.toLocaleString()}`;
+      document.getElementById("age-bday-countdown").textContent = bdayDays === 0 ? "Happy Birthday Today!" : `Next Birthday: ${bdayDays}d`;
+    }
+
+    function copyAgeSummary() {
+      const y = document.getElementById("age-y").textContent;
+      const m = document.getElementById("age-m").textContent;
+      const d = document.getElementById("age-d").textContent;
+      const dob = document.getElementById("dob-input").value;
+      copyString(`DOB: ${dob} | Exact Age: ${y} Years, ${m} Months, ${d} Days`, "Exact Age Summary Copied!");
+    }
+
+    // ==================== INITIALIZE ALL MODULES ON LOAD ====================
+    window.addEventListener("DOMContentLoaded", () => {
+      const savedTheme = localStorage.getItem("naqash_classic_theme") || "pearl";
+      applyTheme(savedTheme);
+      setupPwa();
+      renderDpCanvas();
+      buildFancyFonts();
+      buildQrCode();
+      renderHashtagsAndBios();
+      renderUrduPoetry();
+      computeAge();
+    });
+  </script>
+</body>
+</html>
